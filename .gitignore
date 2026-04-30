@@ -1,0 +1,12 @@
+# Model AI (Terlalu besar)
+models/*.gguf
+
+# Library eksternal (Sudah ada di repo aslinya)
+llama.cpp/
+
+# Binary & Shared Libraries (Dibangun secara lokal)
+dist/*.so
+dist/*.so.*
+
+# Go binaries
+main
